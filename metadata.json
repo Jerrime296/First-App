@@ -1,0 +1,5 @@
+{
+  "name": "AI Story Weaver",
+  "description": "A collaborative storytelling application where you write a part of a story, and a powerful AI model continues it, weaving a unique narrative with you in real-time.",
+  "requestFramePermissions": []
+}
